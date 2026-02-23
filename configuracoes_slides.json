@@ -76,8 +76,171 @@
         "nome_grafico": "S11G2",
         "slide_ppt": 11,
         "altura_cm": 11.1,
-        "largura_cm": 16.1,
+        "largura_cm": 15.9,
         "pos_esq_cm": 17.04,
         "pos_topo_cm": 6.57
+    },
+    {
+        "aba_excel": "Slide 12",
+        "nome_grafico": "S12G1",
+        "slide_ppt": 12,
+        "altura_cm": 11.2,
+        "largura_cm": 10.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.44
+    },
+    {
+        "aba_excel": "Slide 12",
+        "nome_grafico": "S12G2",
+        "slide_ppt": 12,
+        "altura_cm": 11.2,
+        "largura_cm": 11.9,
+        "pos_esq_cm": 10.95,
+        "pos_topo_cm": 6.44
+    },
+    {
+        "aba_excel": "Slide 12",
+        "nome_grafico": "S12G3",
+        "slide_ppt": 12,
+        "altura_cm": 11.2,
+        "largura_cm": 10,
+        "pos_esq_cm": 22.96,
+        "pos_topo_cm": 6.44
+    },
+    {
+        "aba_excel": "Slide 14",
+        "nome_grafico": "S14G1",
+        "slide_ppt": 14,
+        "altura_cm": 11.2,
+        "largura_cm": 24,
+        "pos_esq_cm": 4.9,
+        "pos_topo_cm": 6.5
+    },
+    {
+        "aba_excel": "Slide 15",
+        "nome_grafico": "S15G1",
+        "slide_ppt": 15,
+        "altura_cm": 11.2,
+        "largura_cm": 10.1,
+        "pos_esq_cm": 0.81,
+        "pos_topo_cm": 6.5
+    },
+    {
+        "aba_excel": "Slide 15",
+        "nome_grafico": "S15G2",
+        "slide_ppt": 15,
+        "altura_cm": 11.2,
+        "largura_cm": 11.9,
+        "pos_esq_cm": 10.9,
+        "pos_topo_cm": 6.5
+    },
+    {
+        "aba_excel": "Slide 15",
+        "nome_grafico": "S15G3",
+        "slide_ppt": 15,
+        "altura_cm": 11.2,
+        "largura_cm": 10,
+        "pos_esq_cm": 22.9,
+        "pos_topo_cm": 6.5
+    },
+    {
+        "aba_excel": "Slide 16",
+        "nome_grafico": "S16G1",
+        "slide_ppt": 16,
+        "altura_cm": 11.2,
+        "largura_cm": 32.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.5
+    },
+    {
+        "aba_excel": "Slide 17",
+        "nome_grafico": "S17G1",
+        "slide_ppt": 17,
+        "altura_cm": 11.2,
+        "largura_cm": 24,
+        "pos_esq_cm": 4.9,
+        "pos_topo_cm": 6.5
+    },
+    {
+        "aba_excel": "Slide 18",
+        "nome_grafico": "S18G1",
+        "slide_ppt": 18,
+        "altura_cm": 11.2,
+        "largura_cm": 10.1,
+        "pos_esq_cm": 0.8,
+        "pos_topo_cm": 6.4
+    },
+    {
+        "aba_excel": "Slide 18",
+        "nome_grafico": "S18G2",
+        "slide_ppt": 18,
+        "altura_cm": 11.2,
+        "largura_cm": 11.9,
+        "pos_esq_cm": 10.9,
+        "pos_topo_cm": 6.4
+    },
+    {
+        "aba_excel": "Slide 18",
+        "nome_grafico": "S18G3",
+        "slide_ppt": 18,
+        "altura_cm": 11.2,
+        "largura_cm": 10,
+        "pos_esq_cm": 22.9,
+        "pos_topo_cm": 6.4
+    },
+    {
+        "aba_excel": "Slide 19",
+        "nome_grafico": "S19G1",
+        "slide_ppt": 19,
+        "altura_cm": 11.2,
+        "largura_cm": 32.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.5
+    },
+    {
+        "aba_excel": "Slide 20",
+        "nome_grafico": "S20G1",
+        "slide_ppt": 20,
+        "altura_cm": 11.2,
+        "largura_cm": 16,
+        "pos_esq_cm": 8.89,
+        "pos_topo_cm": 6.48
+    },
+    {
+        "aba_excel": "Slide 21",
+        "nome_grafico": "S21G1",
+        "slide_ppt": 21,
+        "altura_cm": 11.1,
+        "largura_cm": 10.11,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.56
+    },
+    {
+        "aba_excel": "Slide 21",
+        "nome_grafico": "S21G2",
+        "slide_ppt": 21,
+        "altura_cm": 11.1,
+        "largura_cm": 11.98,
+        "pos_esq_cm": 10.95,
+        "pos_topo_cm": 6.56
+    },
+    {
+        "aba_excel": "Slide 21",
+        "nome_grafico": "S21G3",
+        "slide_ppt": 21,
+        "altura_cm": 11.1,
+        "largura_cm": 11.98,
+        "pos_esq_cm": 22.81,
+        "pos_topo_cm": 6.56
+    },
+    {
+        "aba_excel": "Slide 22",
+        "nome_grafico": "S22G1",
+        "slide_ppt": 22,
+        "altura_cm": 11.2,
+        "largura_cm": 32.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.53
     }
+    
 ]

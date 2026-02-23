@@ -114,11 +114,11 @@ def executar_automacao():
 
 # Configuração da Interface Gráfica
 janela = tk.Tk()
-janela.title("Automação Excel -> PowerPoint")
-janela.geometry("500x400")
+janela.title("Automação Excel -> PowerPoint (Ratings)")
+janela.geometry("500x300")
 janela.eval('tk::PlaceWindow . center')
 
-tk.Label(janela, text="Transferência em Lote de Gráficos", font=("Arial", 14, "bold")).pack(pady=10)
+tk.Label(janela, text="Transferência de Gráficos (Ratings)", font=("Arial", 14, "bold")).pack(pady=10)
 
 btn_excel = tk.Button(janela, text="1. Selecionar Planilha Base", command=selecionar_excel, width=30)
 btn_excel.pack(pady=5)
@@ -129,11 +129,6 @@ btn_ppt = tk.Button(janela, text="2. Selecionar Apresentação", command=selecio
 btn_ppt.pack(pady=5)
 lbl_ppt = tk.Label(janela, text="Nenhum arquivo PowerPoint selecionado", fg="gray")
 lbl_ppt.pack(pady=5)
-
-# --- MUDANÇA NA INTERFACE: Texto mais claro para o usuário ---
-# tk.Label(janela, text="Ano para o título (Substitui o %ANO%):").pack(pady=(10, 0))
-# entry_ano = tk.Entry(janela, width=30)
-# entry_ano.pack(pady=5)
 
 tk.Frame(janela, height=2, bd=1, relief=tk.SUNKEN).pack(fill=tk.X, padx=20, pady=10)
 
