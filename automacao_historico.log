@@ -1,0 +1,171 @@
+20/02/2026 16:26:39 - INFO - --- Iniciando nova execução ---
+20/02/2026 16:26:39 - INFO - Excel selecionado: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\MZ_Estudos_RelatorioRating_2025_TesteSlide7.xlsx
+20/02/2026 16:26:39 - INFO - PowerPoint selecionado: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7.pptx
+20/02/2026 16:26:53 - INFO - Abrindo o Excel e copiando o gráfico S7G1...
+20/02/2026 16:26:55 - INFO - Gráfico copiado com sucesso.
+20/02/2026 16:26:55 - INFO - Abrindo o PowerPoint e colando o gráfico...
+20/02/2026 16:27:00 - INFO - Gráfico redimensionado e posicionado.
+20/02/2026 16:27:00 - INFO - Apresentação salva como novo arquivo: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7_ComGraficos.pptx
+20/02/2026 16:27:03 - INFO - Fechando Excel e finalizando processo.
+20/02/2026 16:27:04 - INFO - --- Execução finalizada ---
+20/02/2026 16:36:34 - INFO - --- Iniciando automação em lote ---
+20/02/2026 16:36:51 - INFO - Processando: S5G1 (Aba: Slide 5 -> Slide: 5)
+20/02/2026 16:36:52 - INFO - Gráfico S5G1 finalizado com sucesso!
+20/02/2026 16:36:53 - INFO - Processando: S6G1 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 16:36:53 - INFO - Gráfico S6G1 finalizado com sucesso!
+20/02/2026 16:36:53 - INFO - Processando: S6G2 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 16:36:54 - INFO - Gráfico S6G2 finalizado com sucesso!
+20/02/2026 16:36:54 - INFO - Processando: S7G1 (Aba: Slide 7 -> Slide: 7)
+20/02/2026 16:36:54 - INFO - Gráfico S7G1 finalizado com sucesso!
+20/02/2026 16:36:55 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7_ComGraficos.pptx
+20/02/2026 16:36:57 - INFO - Fechando arquivos e encerrando.
+20/02/2026 16:57:55 - INFO - --- Iniciando automação em lote ---
+20/02/2026 16:58:13 - INFO - Processando: S5G1 (Aba: Slide 5 -> Slide: 5)
+20/02/2026 16:58:13 - INFO - Título alterado de 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em %ANO%' para 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em 2025'
+20/02/2026 16:58:15 - INFO - Gráfico S5G1 finalizado com sucesso!
+20/02/2026 16:58:15 - INFO - Processando: S6G1 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 16:58:15 - INFO - Título alterado de 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em %ANO%' para 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em 2025'
+20/02/2026 16:58:16 - INFO - Gráfico S6G1 finalizado com sucesso!
+20/02/2026 16:58:16 - INFO - Processando: S6G2 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 16:58:16 - INFO - Título alterado de 'Segmento B3 das empresas que arquivaram Relatórios de Rating em %ANO%' para 'Segmento B3 das empresas que arquivaram Relatórios de Rating em 2025'
+20/02/2026 16:58:17 - INFO - Gráfico S6G2 finalizado com sucesso!
+20/02/2026 16:58:17 - INFO - Processando: S7G1 (Aba: Slide 7 -> Slide: 7)
+20/02/2026 16:58:17 - INFO - Título alterado de 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em %ANO%' para 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em 2025'
+20/02/2026 16:58:18 - INFO - Gráfico S7G1 finalizado com sucesso!
+20/02/2026 16:58:18 - INFO - Processando: S8G1 (Aba: Slide 8 -> Slide: 8)
+20/02/2026 16:58:18 - INFO - Título alterado de 'Quantidade de Relatórios de Ratings arquivados por mês %ANO% x 2024' para 'Quantidade de Relatórios de Ratings arquivados por mês 2025 x 2024'
+20/02/2026 16:58:18 - INFO - Gráfico S8G1 finalizado com sucesso!
+20/02/2026 16:58:19 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7_ComGraficos.pptx
+20/02/2026 16:58:22 - INFO - Fechando arquivos e encerrando.
+20/02/2026 17:00:44 - INFO - --- Iniciando automação em lote ---
+20/02/2026 17:00:53 - INFO - Processando: S5G1 (Aba: Slide 5 -> Slide: 5)
+20/02/2026 17:00:53 - INFO - Título alterado de 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em %ANO%' para 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em 2025'
+20/02/2026 17:00:55 - INFO - Gráfico S5G1 finalizado com sucesso!
+20/02/2026 17:00:55 - INFO - Processando: S6G1 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 17:00:55 - INFO - Título alterado de 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em %ANO%' para 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em 2025'
+20/02/2026 17:00:56 - INFO - Gráfico S6G1 finalizado com sucesso!
+20/02/2026 17:00:56 - INFO - Processando: S6G2 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 17:00:56 - INFO - Título alterado de 'Segmento B3 das empresas que arquivaram Relatórios de Rating em %ANO%' para 'Segmento B3 das empresas que arquivaram Relatórios de Rating em 2025'
+20/02/2026 17:00:57 - INFO - Gráfico S6G2 finalizado com sucesso!
+20/02/2026 17:00:57 - INFO - Processando: S7G1 (Aba: Slide 7 -> Slide: 7)
+20/02/2026 17:00:58 - INFO - Título alterado de 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em %ANO%' para 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em 2025'
+20/02/2026 17:00:58 - INFO - Gráfico S7G1 finalizado com sucesso!
+20/02/2026 17:00:58 - INFO - Processando: S8G1 (Aba: Slide 8 -> Slide: 8)
+20/02/2026 17:00:59 - INFO - Título alterado de 'Quantidade de Relatórios de Ratings arquivados por mês %ANO% x 2024' para 'Quantidade de Relatórios de Ratings arquivados por mês 2025 x 2024'
+20/02/2026 17:00:59 - INFO - Gráfico S8G1 finalizado com sucesso!
+20/02/2026 17:00:59 - INFO - Processando: S9G1 (Aba: Slide 9 -> Slide: 9)
+20/02/2026 17:01:00 - INFO - Título alterado de 'Empresas que Mais Arquivaram Relatórios de Rating em % do total em %ANO%' para 'Empresas que Mais Arquivaram Relatórios de Rating em % do total em 2025'
+20/02/2026 17:01:00 - INFO - Gráfico S9G1 finalizado com sucesso!
+20/02/2026 17:01:01 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7_ComGraficos_ComGraficos.pptx
+20/02/2026 17:01:03 - INFO - Fechando arquivos e encerrando.
+20/02/2026 19:39:22 - INFO - --- Iniciando automação em lote ---
+20/02/2026 19:42:31 - INFO - Processando: S5G1 (Aba: Slide 5 -> Slide: 5)
+20/02/2026 19:42:32 - INFO - Título alterado de 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em %ANO%' para 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em 2025'
+20/02/2026 19:42:33 - INFO - Gráfico S5G1 finalizado com sucesso!
+20/02/2026 19:42:33 - INFO - Processando: S6G1 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 19:42:34 - INFO - Título alterado de 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em %ANO%' para 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em 2025'
+20/02/2026 19:42:35 - INFO - Gráfico S6G1 finalizado com sucesso!
+20/02/2026 19:42:35 - INFO - Processando: S6G2 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 19:42:35 - INFO - Título alterado de 'Segmento B3 das empresas que arquivaram Relatórios de Rating em %ANO%' para 'Segmento B3 das empresas que arquivaram Relatórios de Rating em 2025'
+20/02/2026 19:42:36 - INFO - Gráfico S6G2 finalizado com sucesso!
+20/02/2026 19:42:36 - INFO - Processando: S7G1 (Aba: Slide 7 -> Slide: 7)
+20/02/2026 19:42:37 - INFO - Título alterado de 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em %ANO%' para 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em 2025'
+20/02/2026 19:42:38 - INFO - Gráfico S7G1 finalizado com sucesso!
+20/02/2026 19:42:38 - INFO - Processando: S8G1 (Aba: Slide 8 -> Slide: 8)
+20/02/2026 19:42:38 - INFO - Título alterado de 'Quantidade de Relatórios de Ratings arquivados por mês %ANO% x 2024' para 'Quantidade de Relatórios de Ratings arquivados por mês 2025 x 2024'
+20/02/2026 19:42:39 - INFO - Gráfico S8G1 finalizado com sucesso!
+20/02/2026 19:42:39 - INFO - Processando: S9G1 (Aba: Slide 9 -> Slide: 9)
+20/02/2026 19:42:40 - INFO - Título alterado de 'Empresas que Mais Arquivaram Relatórios de Rating em % do total em %ANO%' para 'Empresas que Mais Arquivaram Relatórios de Rating em % do total em 2025'
+20/02/2026 19:42:41 - INFO - Gráfico S9G1 finalizado com sucesso!
+20/02/2026 19:42:41 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7a11_ComGraficos.pptx
+20/02/2026 19:42:46 - INFO - Fechando arquivos e encerrando.
+20/02/2026 19:43:12 - INFO - --- Iniciando automação em lote ---
+20/02/2026 19:43:31 - INFO - Processando: S5G1 (Aba: Slide 5 -> Slide: 5)
+20/02/2026 19:43:31 - INFO - Título alterado de 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em %ANO%' para 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em 2025'
+20/02/2026 19:43:32 - INFO - Gráfico S5G1 finalizado com sucesso!
+20/02/2026 19:43:32 - INFO - Processando: S6G1 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 19:43:32 - INFO - Título alterado de 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em %ANO%' para 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em 2025'
+20/02/2026 19:43:33 - INFO - Gráfico S6G1 finalizado com sucesso!
+20/02/2026 19:43:33 - INFO - Processando: S6G2 (Aba: Slide 6 -> Slide: 6)
+20/02/2026 19:43:33 - INFO - Título alterado de 'Segmento B3 das empresas que arquivaram Relatórios de Rating em %ANO%' para 'Segmento B3 das empresas que arquivaram Relatórios de Rating em 2025'
+20/02/2026 19:43:34 - INFO - Gráfico S6G2 finalizado com sucesso!
+20/02/2026 19:43:34 - INFO - Processando: S7G1 (Aba: Slide 7 -> Slide: 7)
+20/02/2026 19:43:34 - INFO - Título alterado de 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em %ANO%' para 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em 2025'
+20/02/2026 19:43:34 - INFO - Gráfico S7G1 finalizado com sucesso!
+20/02/2026 19:43:34 - INFO - Processando: S8G1 (Aba: Slide 8 -> Slide: 8)
+20/02/2026 19:43:34 - INFO - Título alterado de 'Quantidade de Relatórios de Ratings arquivados por mês %ANO% x 2024' para 'Quantidade de Relatórios de Ratings arquivados por mês 2025 x 2024'
+20/02/2026 19:43:35 - INFO - Gráfico S8G1 finalizado com sucesso!
+20/02/2026 19:43:35 - INFO - Processando: S9G1 (Aba: Slide 9 -> Slide: 9)
+20/02/2026 19:43:35 - INFO - Título alterado de 'Empresas que Mais Arquivaram Relatórios de Rating em % do total em %ANO%' para 'Empresas que Mais Arquivaram Relatórios de Rating em % do total em 2025'
+20/02/2026 19:43:36 - INFO - Gráfico S9G1 finalizado com sucesso!
+20/02/2026 19:43:36 - INFO - Processando: S10G1 (Aba: Slide 10 -> Slide: 10)
+20/02/2026 19:43:36 - INFO - Título alterado de 'Distribuição dos Relatórios por Agência %ANO% x 2024' para 'Distribuição dos Relatórios por Agência 2025 x 2024'
+20/02/2026 19:43:37 - INFO - Gráfico S10G1 finalizado com sucesso!
+20/02/2026 19:43:37 - INFO - Processando: S11G1 (Aba: Slide 11 -> Slide: 11)
+20/02/2026 19:43:37 - INFO - Título alterado de 'Proporção de Arquivamentos por Agência por Mês' para 'Proporção de Arquivamentos por Agência por Mês'
+20/02/2026 19:43:38 - INFO - Gráfico S11G1 finalizado com sucesso!
+20/02/2026 19:43:38 - INFO - Processando: S11G2 (Aba: Slide 11 -> Slide: 11)
+20/02/2026 19:43:38 - INFO - Título alterado de 'Proporção de Arquivamentos por Agência por Trimestre' para 'Proporção de Arquivamentos por Agência por Trimestre'
+20/02/2026 19:43:38 - INFO - Gráfico S11G2 finalizado com sucesso!
+20/02/2026 19:43:39 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7a11_ComGraficos.pptx
+20/02/2026 19:43:40 - INFO - Fechando arquivos e encerrando.
+23/02/2026 13:30:20 - INFO - --- Iniciando automação em lote ---
+23/02/2026 13:31:00 - ERROR - Erro: name 'ano_digitado' is not defined
+23/02/2026 13:31:03 - INFO - Fechando arquivos e encerrando.
+23/02/2026 13:31:30 - INFO - --- Iniciando automação em lote ---
+23/02/2026 13:32:14 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\automatico_1325\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7a11_SemGraficos_ComGraficos.pptx
+23/02/2026 13:32:15 - INFO - Fechando arquivos e encerrando.
+23/02/2026 13:32:47 - INFO - --- Iniciando automação em lote ---
+23/02/2026 13:33:16 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\automatico_1325\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7a11_SemGraficos_ComGraficos.pptx
+23/02/2026 13:33:26 - INFO - Fechando arquivos e encerrando.
+23/02/2026 13:35:13 - INFO - --- Iniciando automação em lote ---
+23/02/2026 13:35:44 - INFO - Processando: S5G1 (Aba: Slide 5 -> Slide: 5)
+23/02/2026 13:35:45 - INFO - Título alterado de 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em %ANO%' para 'Setores das empresas que arquivaram Relatórios de Ratings na CVM em 2026'
+23/02/2026 13:35:46 - INFO - Gráfico S5G1 finalizado com sucesso!
+23/02/2026 13:35:46 - INFO - Processando: S6G1 (Aba: Slide 6 -> Slide: 6)
+23/02/2026 13:35:46 - INFO - Título alterado de 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em %ANO%' para 'Categoria CVM das Empresas que Arquivaram Relatório de Rating em 2026'
+23/02/2026 13:35:47 - INFO - Gráfico S6G1 finalizado com sucesso!
+23/02/2026 13:35:47 - INFO - Processando: S6G2 (Aba: Slide 6 -> Slide: 6)
+23/02/2026 13:35:47 - INFO - Título alterado de 'Segmento B3 das empresas que arquivaram Relatórios de Rating em %ANO%' para 'Segmento B3 das empresas que arquivaram Relatórios de Rating em 2026'
+23/02/2026 13:35:48 - INFO - Gráfico S6G2 finalizado com sucesso!
+23/02/2026 13:35:48 - INFO - Processando: S7G1 (Aba: Slide 7 -> Slide: 7)
+23/02/2026 13:35:48 - INFO - Título alterado de 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em %ANO%' para 'Porcentagem por setor de Relatórios de Rating enviados à CVM em relação ao total em 2026'
+23/02/2026 13:35:49 - INFO - Gráfico S7G1 finalizado com sucesso!
+23/02/2026 13:35:49 - INFO - Processando: S8G1 (Aba: Slide 8 -> Slide: 8)
+23/02/2026 13:35:49 - INFO - Título alterado de 'Quantidade de Relatórios de Ratings arquivados por mês %ANO% x 2024' para 'Quantidade de Relatórios de Ratings arquivados por mês 2026 x 2024'
+23/02/2026 13:35:50 - INFO - Gráfico S8G1 finalizado com sucesso!
+23/02/2026 13:35:50 - INFO - Processando: S9G1 (Aba: Slide 9 -> Slide: 9)
+23/02/2026 13:35:51 - INFO - Título alterado de 'Empresas que Mais Arquivaram Relatórios de Rating em % do total em %ANO%' para 'Empresas que Mais Arquivaram Relatórios de Rating em % do total em 2026'
+23/02/2026 13:35:52 - INFO - Gráfico S9G1 finalizado com sucesso!
+23/02/2026 13:35:52 - INFO - Processando: S10G1 (Aba: Slide 10 -> Slide: 10)
+23/02/2026 13:35:52 - INFO - Título alterado de 'Distribuição dos Relatórios por Agência %ANO% x 2024' para 'Distribuição dos Relatórios por Agência 2026 x 2024'
+23/02/2026 13:35:53 - INFO - Gráfico S10G1 finalizado com sucesso!
+23/02/2026 13:35:53 - INFO - Processando: S11G1 (Aba: Slide 11 -> Slide: 11)
+23/02/2026 13:35:54 - INFO - Título alterado de 'Proporção de Arquivamentos por Agência por Mês' para 'Proporção de Arquivamentos por Agência por Mês'
+23/02/2026 13:35:54 - INFO - Gráfico S11G1 finalizado com sucesso!
+23/02/2026 13:35:55 - INFO - Processando: S11G2 (Aba: Slide 11 -> Slide: 11)
+23/02/2026 13:35:55 - INFO - Título alterado de 'Proporção de Arquivamentos por Agência por Trimestre' para 'Proporção de Arquivamentos por Agência por Trimestre'
+23/02/2026 13:35:56 - INFO - Gráfico S11G2 finalizado com sucesso!
+23/02/2026 13:35:57 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\automatico_1325\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7a11_SemGraficos_ComGraficos.pptx
+23/02/2026 13:36:01 - INFO - Fechando arquivos e encerrando.
+23/02/2026 13:37:08 - INFO - --- Iniciando automação em lote ---
+23/02/2026 13:37:38 - INFO - Processando: S5G1 (Aba: Slide 5 -> Slide: 5)
+23/02/2026 13:37:39 - INFO - Gráfico S5G1 finalizado com sucesso!
+23/02/2026 13:37:39 - INFO - Processando: S6G1 (Aba: Slide 6 -> Slide: 6)
+23/02/2026 13:37:40 - INFO - Gráfico S6G1 finalizado com sucesso!
+23/02/2026 13:37:40 - INFO - Processando: S6G2 (Aba: Slide 6 -> Slide: 6)
+23/02/2026 13:37:41 - INFO - Gráfico S6G2 finalizado com sucesso!
+23/02/2026 13:37:41 - INFO - Processando: S7G1 (Aba: Slide 7 -> Slide: 7)
+23/02/2026 13:37:42 - INFO - Gráfico S7G1 finalizado com sucesso!
+23/02/2026 13:37:42 - INFO - Processando: S8G1 (Aba: Slide 8 -> Slide: 8)
+23/02/2026 13:37:43 - INFO - Gráfico S8G1 finalizado com sucesso!
+23/02/2026 13:37:43 - INFO - Processando: S9G1 (Aba: Slide 9 -> Slide: 9)
+23/02/2026 13:37:44 - INFO - Gráfico S9G1 finalizado com sucesso!
+23/02/2026 13:37:44 - INFO - Processando: S10G1 (Aba: Slide 10 -> Slide: 10)
+23/02/2026 13:37:45 - INFO - Gráfico S10G1 finalizado com sucesso!
+23/02/2026 13:37:45 - INFO - Processando: S11G1 (Aba: Slide 11 -> Slide: 11)
+23/02/2026 13:37:47 - INFO - Gráfico S11G1 finalizado com sucesso!
+23/02/2026 13:37:47 - INFO - Processando: S11G2 (Aba: Slide 11 -> Slide: 11)
+23/02/2026 13:37:47 - INFO - Gráfico S11G2 finalizado com sucesso!
+23/02/2026 13:37:48 - INFO - Salvo como: C:\Users\Daiane Raso\Desktop\Arquivo\2026\Ratings\automatico_1325\MZ_Estudos_ComunicadosSobreRatings_2025_TesteSlide7a11_SemGraficos_ComGraficos.pptx
+23/02/2026 13:37:51 - INFO - Fechando arquivos e encerrando.
