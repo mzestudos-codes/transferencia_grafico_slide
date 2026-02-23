@@ -1,0 +1,83 @@
+[
+    {
+        "aba_excel": "Slide 5",
+        "nome_grafico": "S5G1",
+        "slide_ppt": 5,
+        "altura_cm": 11.2,
+        "largura_cm": 32.1,
+        "pos_esq_cm": 0.81,
+        "pos_topo_cm": 6.55
+    },
+    {
+        "aba_excel": "Slide 6",
+        "nome_grafico": "S6G1",
+        "slide_ppt": 6,
+        "altura_cm": 11.2,
+        "largura_cm": 16.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.52
+    },
+    {
+        "aba_excel": "Slide 6",
+        "nome_grafico": "S6G2",
+        "slide_ppt": 6,
+        "altura_cm": 11.2,
+        "largura_cm": 15.9,
+        "pos_esq_cm": 17.04,
+        "pos_topo_cm": 6.52
+    },
+    {
+        "aba_excel": "Slide 7",
+        "nome_grafico": "S7G1",
+        "slide_ppt": 7,
+        "altura_cm": 11.2,
+        "largura_cm": 32.1,
+        "pos_esq_cm": 0.81,
+        "pos_topo_cm": 6.55
+    },
+    {
+        "aba_excel": "Slide 8",
+        "nome_grafico": "S8G1",
+        "slide_ppt": 8,
+        "altura_cm": 11.2,
+        "largura_cm": 32.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.52
+    },
+    {
+        "aba_excel": "Slide 9",
+        "nome_grafico": "S9G1",
+        "slide_ppt": 9,
+        "altura_cm": 11.2,
+        "largura_cm": 32.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.52
+    },
+    {
+        "aba_excel": "Slide 10",
+        "nome_grafico": "S10G1",
+        "slide_ppt": 10,
+        "altura_cm": 11.2,
+        "largura_cm": 32.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.52
+    },
+    {
+        "aba_excel": "Slide 11",
+        "nome_grafico": "S11G1",
+        "slide_ppt": 11,
+        "altura_cm": 11.1,
+        "largura_cm": 16.1,
+        "pos_esq_cm": 0.83,
+        "pos_topo_cm": 6.57
+    },
+    {
+        "aba_excel": "Slide 11",
+        "nome_grafico": "S11G2",
+        "slide_ppt": 11,
+        "altura_cm": 11.1,
+        "largura_cm": 16.1,
+        "pos_esq_cm": 17.04,
+        "pos_topo_cm": 6.57
+    }
+]

@@ -3,6 +3,7 @@ from tkinter import filedialog, messagebox
 import win32com.client
 import os
 import logging
+import json
 
 # Configuração do sistema de Logs
 logging.basicConfig(
@@ -11,103 +12,6 @@ logging.basicConfig(
     format='%(asctime)s - %(levelname)s - %(message)s',
     datefmt='%d/%m/%Y %H:%M:%S'
 )
-
-# --- ONFIGURAÇÃO MODULAR ---
-# Esta lista guarda as regras para cada gráfico. 
-# Para adicionar mais gráficos, basta criar um novo bloco com chaves { } e separá-lo por vírgula.
-CONFIGURACAO_GRAFICOS = [
-    {
-        "aba_excel": "Slide 5",
-        "nome_grafico": "S5G1",
-        "slide_ppt": 5,
-        "altura_cm": 11.2,
-        "largura_cm": 32.1,
-        "pos_esq_cm": 0.81, # Posição horizontal (Left)
-        "pos_topo_cm": 6.55 # Posição vertical (Top)
-    },
-    {
-        "aba_excel": "Slide 6",
-        "nome_grafico": "S6G1",
-        "slide_ppt": 6,
-        "altura_cm": 11.2,
-        "largura_cm": 16.1,
-        "pos_esq_cm": 0.83, # Posição horizontal (Left)
-        "pos_topo_cm": 6.52 # Posição vertical (Top)
-    },
-    {
-        "aba_excel": "Slide 6",
-        "nome_grafico": "S6G2",
-        "slide_ppt": 6,
-        "altura_cm": 11.2,
-        "largura_cm": 15.9,
-        "pos_esq_cm": 17.04, # Posição horizontal (Left)
-        "pos_topo_cm": 6.52 # Posição vertical (Top)
-    },
-    {
-        "aba_excel": "Slide 7",
-        "nome_grafico": "S7G1",
-        "slide_ppt": 7,
-        "altura_cm": 11.2,
-        "largura_cm": 32.1,
-        "pos_esq_cm": 0.81, # Posição horizontal (Left)
-        "pos_topo_cm": 6.55 # Posição vertical (Top)
-    },
-    {
-        "aba_excel": "Slide 8",
-        "nome_grafico": "S8G1",
-        "slide_ppt": 8,
-        "altura_cm": 11.2,
-        "largura_cm": 32.1,
-        "pos_esq_cm": 0.83, # Posição horizontal (Left)
-        "pos_topo_cm": 6.52 # Posição vertical (Top)
-    },
-    {
-        "aba_excel": "Slide 9",
-        "nome_grafico": "S9G1",
-        "slide_ppt": 9,
-        "altura_cm": 11.2,
-        "largura_cm": 32.1,
-        "pos_esq_cm": 0.83, # Posição horizontal (Left)
-        "pos_topo_cm": 6.52 # Posição vertical (Top)
-    },
-    {
-        "aba_excel": "Slide 10",
-        "nome_grafico": "S10G1",
-        "slide_ppt": 10,
-        "altura_cm": 11.2,
-        "largura_cm": 32.1,
-        "pos_esq_cm": 0.83, # Posição horizontal (Left)
-        "pos_topo_cm": 6.52 # Posição vertical (Top)
-    },
-    {
-        "aba_excel": "Slide 11",
-        "nome_grafico": "S11G1",
-        "slide_ppt": 11,
-        "altura_cm": 11.1,
-        "largura_cm": 16.1,
-        "pos_esq_cm": 0.83, # Posição horizontal (Left)
-        "pos_topo_cm": 6.57 # Posição vertical (Top)
-    },
-    {
-        "aba_excel": "Slide 11",
-        "nome_grafico": "S11G2",
-        "slide_ppt": 11,
-        "altura_cm": 11.1,
-        "largura_cm": 16.1,
-        "pos_esq_cm": 17.04, # Posição horizontal (Left)
-        "pos_topo_cm": 6.57 # Posição vertical (Top)
-    },
-    # Exemplo de um segundo gráfico (remova o '#' do início das linhas abaixo para ativar):
-    # {
-    #     "aba_excel": "slide 8",
-    #     "nome_grafico": "S8G1",
-    #     "slide_ppt": 8,
-    #     "altura_cm": 15.0,
-    #     "largura_cm": 20.0,
-    #     "pos_esq_cm": 1.5,
-    #     "pos_topo_cm": 3.0
-    # }
-]
 
 def cm_to_points(cm):
     """Converte centímetros em pontos."""
@@ -151,9 +55,6 @@ def selecionar_ppt():
 def executar_automacao():
     caminho_excel = lbl_excel.cget("text")
     caminho_ppt = lbl_ppt.cget("text")
-    
-    # Pegando o ano que o usuário digitou
-    # ano_digitado = entry_ano.get()
 
     if "Nenhum" in caminho_excel or "Nenhum" in caminho_ppt:
         messagebox.showwarning("Atenção", "Selecione os dois arquivos.")
@@ -161,6 +62,19 @@ def executar_automacao():
 
     caminho_excel = os.path.abspath(caminho_excel)
     caminho_ppt = os.path.abspath(caminho_ppt)
+
+    logging.info("--- Iniciando automação em lote ---")
+    
+    try:
+        # Abre o arquivo JSON em modo de leitura ('r') com suporte a acentos (utf-8)
+        with open('configuracoes_slides.json', 'r', encoding='utf-8') as arquivo_json:
+            configuracoes_slides = json.load(arquivo_json)
+    except FileNotFoundError:
+        messagebox.showerror("Erro", "O arquivo 'configuracoes_slides.json' não foi encontrado na mesma pasta do programa.")
+        return
+    except json.JSONDecodeError:
+        messagebox.showerror("Erro", "Existe um erro de formato no seu arquivo 'configuracoes_slides.json' (Verifique as vírgulas e aspas).")
+        return
 
     logging.info("--- Iniciando automação em lote ---")
     
@@ -176,7 +90,7 @@ def executar_automacao():
         wb = excel.Workbooks.Open(caminho_excel)
         apresentacao = ppt.Presentations.Open(caminho_ppt)
 
-        for item_config in CONFIGURACAO_GRAFICOS:
+        for item_config in configuracoes_slides:
             transferir_grafico(wb, apresentacao, item_config)
 
         nome_base, extensao = os.path.splitext(caminho_ppt)
